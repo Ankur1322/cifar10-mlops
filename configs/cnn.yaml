@@ -1,0 +1,17 @@
+baseline:
+  epochs: 15
+  learning_rate: 0.001
+  label_smoothing: 0.0
+  augment: false
+  cosine: false
+  early_stopping_patience: 0
+
+improved:
+  epochs: 60
+  learning_rate: 0.001
+  label_smoothing: 0.1
+  augment: true
+  cosine: true
+  early_stopping_patience: 10
+  filters: [64, 128, 256]
+  dropout: [0.2, 0.3, 0.4]
