@@ -1,0 +1,16 @@
+transfer:
+  backbone: efficientnetv2_b0   # efficientnetv2_b0 | efficientnetv2_b1 | mobilenetv3_large
+  image_size: 128
+  dropout: 0.2
+  label_smoothing: 0.1
+  augment: true
+  mixed_precision: true
+  stage1:
+    epochs: 3
+    learning_rate: 0.001
+  stage2:
+    epochs: 12
+    learning_rate: 0.0001
+    unfreeze_layers: 100
+    cosine: true
+    early_stopping_patience: 5
